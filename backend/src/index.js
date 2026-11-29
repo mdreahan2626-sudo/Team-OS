@@ -95,8 +95,8 @@ async function start() {
       console.warn('[Redis] starting without active Redis cache:', err.message);
     });
 
-    server.listen(env.PORT, () => {
-      console.log(`[TeamOS Backend] listening on http://localhost:${env.PORT}`);
+    server.listen(env.PORT, '0.0.0.0', () => {
+      console.log(`[TeamOS Backend] listening on http://0.0.0.0:${env.PORT}`);
     });
   } catch (err) {
     console.error('[TeamOS Backend] failed to start:', err);
